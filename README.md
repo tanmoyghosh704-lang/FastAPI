@@ -56,7 +56,7 @@ Raw inputs (`age`, `weight`, `height`, `smoker`, `city`, `income_lpa`, `occupati
 
 ## 2. Backend — FastAPI (`app.py`)
 
-Exposes a single prediction endpoint that accepts raw applicant details, computes the same engineered features used in training, and runs them through the loaded model.
+Exposes a single prediction endpoint that accepts raw applicant details, computes the same engineered features used in training, and runs them through the model.
 
 ### Endpoint
 
